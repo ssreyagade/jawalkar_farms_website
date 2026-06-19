@@ -40,10 +40,22 @@
   "highlights": {
     "title": "Why Jawalkar Farms?",
     "items": [
-      { "title": "Nature & Greenery", "desc": "Surrounded by lush green farms and peaceful countryside" },
-      { "title": "Maharashtrian Food", "desc": "Authentic home-style veg & non-veg meals, freshly prepared" },
-      { "title": "Comfortable Rooms", "desc": "Clean, spacious rooms with all basic facilities for families" },
-      { "title": "Tent Camping", "desc": "Sleep under the stars with bonfire and nature sounds" }
+      {
+        "title": "Nature & Greenery",
+        "desc": "Surrounded by lush green farms and peaceful countryside"
+      },
+      {
+        "title": "Maharashtrian Food",
+        "desc": "Authentic home-style veg & non-veg meals, freshly prepared"
+      },
+      {
+        "title": "Comfortable Rooms",
+        "desc": "Clean, spacious rooms with all basic facilities for families"
+      },
+      {
+        "title": "Tent Camping",
+        "desc": "Sleep under the stars with bonfire and nature sounds"
+      }
     ]
   },
   "facilities": {
@@ -65,13 +77,34 @@
     "title": "Things to Do",
     "subtitle": "Create memorable moments at Jawalkar Farms",
     "items": [
-      { "title": "Tent Camping", "desc": "Sleep under the stars with comfortable tents, bonfire, and the sounds of nature all around you." },
-      { "title": "Outdoor Dining", "desc": "Enjoy freshly cooked meals in our open-air dining area surrounded by greenery and fresh air." },
-      { "title": "Children's Play Area", "desc": "A safe outdoor play space with swings, open ground, and plenty of room for kids to run and play." },
-      { "title": "Garden Walks", "desc": "Take a peaceful stroll through our green garden and enjoy the calm countryside atmosphere." },
-      { "title": "Family Gatherings", "desc": "Celebrate birthdays, anniversaries, or simply enjoy quality time with your loved ones." },
-      { "title": "Events & Parties", "desc": "Host small parties, team outings, or celebrations in our spacious outdoor event area." },
-      { "title": "Swimming Pool", "desc": "Take a refreshing dip in our pristine swimming pool and relax by the water." }
+      {
+        "title": "Tent Camping",
+        "desc": "Sleep under the stars with comfortable tents, bonfire, and the sounds of nature all around you."
+      },
+      {
+        "title": "Outdoor Dining",
+        "desc": "Enjoy freshly cooked meals in our open-air dining area surrounded by greenery and fresh air."
+      },
+      {
+        "title": "Children's Play Area",
+        "desc": "A safe outdoor play space with swings, open ground, and plenty of room for kids to run and play."
+      },
+      {
+        "title": "Garden Walks",
+        "desc": "Take a peaceful stroll through our green garden and enjoy the calm countryside atmosphere."
+      },
+      {
+        "title": "Family Gatherings",
+        "desc": "Celebrate birthdays, anniversaries, or simply enjoy quality time with your loved ones."
+      },
+      {
+        "title": "Events & Parties",
+        "desc": "Host small parties, team outings, or celebrations in our spacious outdoor event area."
+      },
+      {
+        "title": "Swimming Pool",
+        "desc": "Take a refreshing dip in our pristine swimming pool and relax by the water."
+      }
     ]
   },
   "food": {
@@ -99,7 +132,13 @@
     "checkin": "Check-in: 12 PM",
     "checkout": "Check-out: 11 AM",
     "ctaBook": "Inquire to Book",
-    "amenities": ["Bathroom", "Parking", "Tea/Coffee", "Garden Access", "Hot Water"]
+    "amenities": [
+      "Bathroom",
+      "Parking",
+      "Tea/Coffee",
+      "Garden Access",
+      "Hot Water"
+    ]
   },
   "nearby": {
     "title": "Explore the Area",
@@ -158,6 +197,6 @@
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Info",
     "followUs": "Follow Us",
-    "rights": "© 2024 Jawalkar Farms. All rights reserved."
+    "rights": "© 2026 Jawalkar Farms. All rights reserved."
   }
 }
